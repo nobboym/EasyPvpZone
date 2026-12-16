@@ -7,7 +7,6 @@ import net.kyori.adventure.title.Title;
 
 import org.bukkit.Material;
 import org.bukkit.Sound;
-import org.bukkit.attribute.Attribute;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
 
@@ -55,9 +54,7 @@ public final class ZoneActionService {
                         plugin.getServer()
                                 .dispatchCommand(
                                         plugin.getServer().getConsoleSender(), withoutSlash(value));
-                case "HEAL" ->
-                        player.setHealth(
-                                player.getAttribute(Attribute.GENERIC_MAX_HEALTH).getValue());
+                case "HEAL" -> player.setHealth(player.getMaxHealth());
                 case "HUNGER" -> {
                     player.setFoodLevel(20);
                     player.setSaturation(20f);

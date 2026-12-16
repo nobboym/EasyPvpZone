@@ -9,7 +9,6 @@ import dev.easypvpzone.model.Zone;
 import org.bukkit.Material;
 import org.bukkit.Particle;
 import org.bukkit.Sound;
-import org.bukkit.attribute.Attribute;
 import org.bukkit.block.Block;
 import org.bukkit.entity.AbstractArrow;
 import org.bukkit.entity.Entity;
@@ -565,8 +564,7 @@ public final class PvpListener implements Listener {
     }
 
     private void rewardKill(Player killer) {
-        if (plugin.rules().rewardHeal())
-            killer.setHealth(killer.getAttribute(Attribute.GENERIC_MAX_HEALTH).getValue());
+        if (plugin.rules().rewardHeal()) killer.setHealth(killer.getMaxHealth());
         if (plugin.rules().rewardGoldenApple())
             killer.getInventory().addItem(new ItemStack(Material.GOLDEN_APPLE));
     }

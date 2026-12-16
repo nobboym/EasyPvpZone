@@ -7,7 +7,6 @@ import dev.easypvpzone.model.Kit;
 import dev.easypvpzone.model.PlayerSnapshot;
 import dev.easypvpzone.model.Zone;
 
-import org.bukkit.attribute.Attribute;
 import org.bukkit.entity.Player;
 
 import java.util.HashMap;
@@ -150,7 +149,7 @@ public final class PlayerService {
         player.getInventory().setItemInOffHand(null);
         player.getActivePotionEffects()
                 .forEach(effect -> player.removePotionEffect(effect.getType()));
-        player.setHealth(player.getAttribute(Attribute.GENERIC_MAX_HEALTH).getValue());
+        player.setHealth(player.getMaxHealth());
         player.setFoodLevel(20);
         player.setSaturation(20f);
     }

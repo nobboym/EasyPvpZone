@@ -37,11 +37,7 @@ public record PlayerSnapshot(
                 .forEach(effect -> player.removePotionEffect(effect.getType()));
         effects.forEach(player::addPotionEffect);
         player.setGameMode(gameMode);
-        player.setHealth(
-                Math.min(
-                        health,
-                        player.getAttribute(org.bukkit.attribute.Attribute.GENERIC_MAX_HEALTH)
-                                .getValue()));
+        player.setHealth(Math.min(health, player.getMaxHealth()));
         player.setFoodLevel(food);
         player.setSaturation(saturation);
         player.updateInventory();
