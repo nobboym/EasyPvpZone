@@ -1,12 +1,14 @@
 # EasyPvpZone
 
-**Paper** · Java 21 · v1.0.0 · [nob_boy](https://github.com/nobboym)
+**Minecraft Paper plugin** · Java 21 · v1.0.0 · [nob_boy](https://github.com/nobboym)
 
-Define PvP arenas with separate rules, kits, statistics and holograms. Staff can select regions in game and change the kit rotation without editing the arena coordinates by hand.
+[Download the latest JAR](https://github.com/nobboym/EasyPvpZone/releases/latest) · [Commands, permissions and API](REFERENCE.md) · [All plugins](https://github.com/nobboym)
+
+**PvP arenas with rotating kits, holograms and leaderboards.** Define PvP arenas with separate rules, kits, statistics and holograms. Staff can select regions in game and change the kit rotation without editing the arena coordinates by hand.
 
 ## Using EasyPvpZone
 
-Start with `/epz regionmode` and the configured selection item. Use `/epz list` and `/epz status` to check the zones.
+Start with `/epz regionmode square` and the configured selection item. Use `/epz list` and `/epz status` to check the zones.
 
 Give `easypvpzone.admin` to arena managers. `/epz reload` applies file edits. `easypvpzone.bypass` exempts a player from zone restrictions.
 
@@ -15,8 +17,6 @@ Give `easypvpzone.admin` to arena managers. `/epz reload` applies file edits. `e
 Use `config.yml` for selection, storage, kits and holograms. `pvp.yml` controls the rules. `actions.yml` and `messages.yml` control responses.
 
 [actions.yml](src/main/resources/actions.yml) · [config.yml](src/main/resources/config.yml) · [messages.yml](src/main/resources/messages.yml) · [pvp.yml](src/main/resources/pvp.yml)
-
-See the [command and permission definitions](src/main/resources/plugin.yml) for the full list of registered commands and defaults.
 
 ## Build and install
 
