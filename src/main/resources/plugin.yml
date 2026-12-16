@@ -1,0 +1,22 @@
+name: EasyPvpZone
+version: 1.0.0
+main: dev.easypvpzone.EasyPvpZonePlugin
+api-version: '1.21'
+author: nob_boy
+description: PvP arena zones, kits, statistics, holograms, and PlaceholderAPI support.
+softdepend: [PlaceholderAPI]
+# Paper downloads this only when the server starts. It is required only when
+# storage.type is MYSQL; YAML users do not need to install a database driver.
+libraries:
+  - com.mysql:mysql-connector-j:8.4.0
+commands:
+  epz:
+    description: Manage EasyPvpZone arenas, kits, holograms, and PvP rules.
+    usage: /epz <regionmode|createzone|deletezone|list|status|kit|reload>
+permissions:
+  easypvpzone.admin:
+    description: Allows all EasyPvpZone administration commands.
+    default: op
+  easypvpzone.bypass:
+    description: Bypasses EasyPvpZone's protection rules for blocks, items, inventory, damage, and interactions.
+    default: op

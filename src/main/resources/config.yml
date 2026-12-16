@@ -1,0 +1,44 @@
+# EasyPvpZone core settings. Messages, rules, and automated actions live in
+# messages.yml, pvp.yml, and actions.yml so this file stays short.
+
+# The item administrators use to select zone points.
+selection-item: GOLDEN_HOE
+
+# Storage mode: YAML requires no database. MYSQL stores zones and statistics
+# in MySQL, while EasyPvpZone keeps readable YAML backup files.
+storage:
+  type: YAML # YAML or MYSQL
+  mysql:
+    host: localhost
+    port: 3306
+    database: easypvpzone
+    username: ''
+    password: ''
+    use-ssl: false
+    # Final names are table-prefix plus the suffix below. Use letters, numbers, and _ only.
+    table-prefix: epz_
+    tables:
+      zones: zones
+      players: players
+
+# Default vertical range for a newly selected zone.
+selection-default-height:
+  use-world-limits: true
+  min-y: -64
+  max-y: 319
+
+# Zone kits rotate in the order configured with /epz zonekit add.
+kit-rotation:
+  enabled: true
+  interval-minutes: 10
+
+# TextDisplay holograms, never armor stands.
+holograms:
+  default-facing: FIXED # FIXED, VERTICAL, HORIZONTAL, or CENTER
+  background-color: transparent
+  text-opacity: 255
+  line-width: 200
+  scale: 1.0
+  shadow: true
+  see-through: false
+  placeholder-refresh-seconds: 1

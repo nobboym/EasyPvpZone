@@ -1,0 +1,18 @@
+# Actions run for the affected player when they enter, leave, or die in an arena.
+# Available replacements: %player% and %zone%.
+# [MESSAGE] &aText                  Send a chat message to the player.
+# [BROADCAST] &6Text                Send a chat message to all online players.
+# [ACTIONBAR] &eText                Show text above the player's hotbar.
+# [TITLE] Title;Subtitle;10;40;10   Show title; timings are fade-in/stay/fade-out ticks.
+# [SOUND] BLOCK_NOTE_BLOCK_HAT      Play a Bukkit sound to the player. Dots also work.
+# [COMMAND] spawn                   Make the player run a command.
+# [CONSOLE] give %player% diamond 1 Make the server console run a command.
+# [HEAL]                            Restore the player's health.
+# [HUNGER]                          Restore the player's food and saturation.
+# [ITEM] DIAMOND 3                  Give a material and amount to the player.
+zone-actions:
+  enter:
+    - "[ACTIONBAR] &aYou entered &e%zone%"
+  leave:
+    - "[ACTIONBAR] &eYou left &6%zone%"
+  death: []

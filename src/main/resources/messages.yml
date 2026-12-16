@@ -1,0 +1,54 @@
+# All player-facing EasyPvpZone messages. Both & color codes and MiniMessage work.
+messages:
+  prefix: "&6[EPZ] "
+  entered: "&aYou entered &e%zone%&a."
+  left: "&eYou left %zone%."
+  blocked-command: "&cYou cannot use that command while in a PvP zone."
+  command-help: |-
+    &6&lEasyPvpZone Commands
+
+    &f/epz <arena> &7- Teleport to arena
+    &f/epz status [player] &7- View PvP stats
+
+    &c&lAdmin Commands
+    &f/epz regionmode <square|manual> &7- Start region selection
+    &f/epz regionheight <minY> <maxY> &7- Set selection height
+    &f/epz createzone <id> &7- Create arena zone
+    &f/epz deletezone <id> &7- Delete arena zone
+    &f/epz setspawn <arena> &7- Set arena spawn and facing
+    &f/epz zoneheight <arena> <minY> <maxY> &7- Update arena height
+    &f/epz zonekit <arena> <kit> &7- Set current arena kit
+    &f/epz zone nextkit <arena> &7- Skip to the next arena kit
+    &f/epz zone stop <arena> &7- Stop an arena without deleting it
+    &f/epz zone start <arena> &7- Start a stopped arena
+    &f/epz list &7- List all zones
+
+    &b&lKit Commands
+    &f/epz kit create <name> &7- Create kit
+    &f/epz kit edit <name> &7- Open kit editor
+    &f/epz kit delete <name> &7- Delete kit
+
+    &d&lHologram Commands
+    &f/epz hologram list &7- List holograms
+    &f/epz hologram create <id> &7- Create TextDisplay hologram
+    &f/epz hologram remove <id> &7- Remove hologram
+    &f/epz hologram move <id> &7- Move hologram here
+    &f/epz hologram move <id> <x> <y> <z> <yaw> &7- Set location and facing
+    &f/epz hologram setline <id> <line> <text> &7- Edit text
+    &f/epz hologram addline <id> <text> &7- Add text line
+    &f/epz hologram removeline <id> <line> &7- Remove text line
+    &f/epz hologram facing <id> <facing> &7- Set display facing
+
+    &e&lOther
+    &f/epz reload &7- Reload all configuration files
+
+# Sent instead of the normal death message for a valid PvP-zone kill.
+# Available placeholders: %killer%, %victim%, %weapon%, %streak%
+kill-message: "&c%killer% &fdefeated &c%victim% &7with %weapon%"
+kill-messages:
+  - "&4%killer% &6sent &4%victim% &6back to spawn with %weapon%!"
+  - "&6%victim% &4forgot to dodge %killer%'s %weapon%!"
+  - "&4%killer% &6wins the duel. %victim%, warm up and try again!"
+  - "&4%victim% &6was outplayed by &4%killer% &6using %weapon%."
+  - "&4%killer% &6is on a %streak% kill streak! &4%victim% &6was next."
+  - "&6The arena got quiet after &4%killer% &6defeated &4%victim%."

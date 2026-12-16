@@ -1,0 +1,71 @@
+# Protection rules outside arenas. true means EasyPvpZone cancels that action.
+# Players with easypvpzone.bypass ignore all rules in this file.
+outside-zone:
+  disable_hunger_loss: true
+  disable_fall_damage: true
+  disable_player_pvp: true
+  disable_void_death: true
+  disable_fire_damage: true
+  disable_drowning: true
+  disable_off_hand_swap: false
+  disable_item_drop: true
+  disable_item_pickup: true
+  disable_block_break: true
+  disable_block_place: true
+  disable_block_interact: true
+
+# Arena rules. true means the action is allowed while the player is in a zone.
+inside-zone:
+  enable_hunger_loss: true
+  enable_fall_damage: true
+  enable_player_pvp: true
+  enable_void_death: true
+  enable_fire_damage: true
+  enable_drowning: true
+  enable_off_hand_swap: true
+  enable_item_drop: true
+  enable_item_pickup: true
+  enable_block_break: true
+  enable_block_place: true
+  enable_block_interact: true
+  # Allow normal inventory clicks, drag-and-drop, and the number keys 1-9 in PvP.
+  enable_inventory_click: true
+  enable_inventory_drag: true
+  enable_hotbar_number_swap: true
+
+pvp:
+  # Commands blocked only while inside a PvP zone. Do not include the first slash.
+  blocked-commands:
+    - gadgetsmenu
+    - reward
+    - fly
+  block-placement:
+    # A placed PvP-zone block is removed after this delay and optionally returned.
+    remove-after-seconds: 5
+    refund-on-remove: true
+  arrow-refill:
+    enabled: true
+    delay-seconds: 5
+    make-bows-infinite: true
+    action-bar:
+      enabled: true
+      message: "&eNext arrow in &6%seconds%&es"
+  kill-rewards:
+    heal-to-full: true
+    give-golden-apple: true
+  # Visual feedback for arena kills and totem saves.
+  effects:
+    kill:
+      enabled: true
+      particle: FIREWORK
+      particle-count: 35
+      sound: ENTITY_PLAYER_LEVELUP
+    totem:
+      enabled: true
+      particle: TOTEM_OF_UNDYING
+      duration-ticks: 12
+      particles-per-tick: 18
+  # A player who damaged the victim in this many seconds before a PvP-zone death
+  # receives one assistance point, unless that player got the kill.
+  assists:
+    window-seconds: 15
